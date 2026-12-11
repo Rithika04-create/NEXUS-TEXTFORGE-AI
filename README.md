@@ -1,5 +1,15 @@
 🧠 NEXUS TEXTFORGE AI
 
+## 🚀 Live Demo
+
+Experience NEXUS TEXTFORGE AI here:
+
+🔗 [Launch NEXUS TEXTFORGE AI](https://nexus-textforge-ai-vrvmnfmv3xj8adqlagnm8h.streamlit.app/)
+
+## 💻 GitHub Repository
+
+🔗 [View Source Code](https://github.com/Rithika04-create/NEXUS-TEXTFORGE-AI)
+
 Where Characters Become Intelligence.
 
 NEXUS TEXTFORGE AI is an interactive character-level language generation laboratory developed for the Skill Nexis Week 2 internship assignment.
@@ -24,6 +34,17 @@ NEXUS TEXTFORGE AI is an interactive character-level language generation laborat
 - NumPy
 - Matplotlib
 
+## 🏷️ Technologies & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
 📂 Project Structure
 
 skill-nexis-week2-textforge/
@@ -34,6 +55,7 @@ skill-nexis-week2-textforge/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+└──NEXIS_TEXTFORGE_AI_Week2.ipynb
 
 ▶️ Run Locally
 
