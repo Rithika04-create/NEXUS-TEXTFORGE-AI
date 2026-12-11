@@ -71,6 +71,16 @@ streamlit run app.py
 - Training Loss: 2.4552
 - Validation Loss: 2.4532
 
+## 📊 Model Performance
+
+| Metric | Value |
+|---|---:|
+| Training Steps | 1200 |
+| Training Loss | 2.4552 |
+| Validation Loss | 2.4532 |
+| Model Parameters | 784 |
+| Vocabulary Size | 28 |
+
 🎯 Project Goal
 
 To understand how small language models learn character patterns and generate new name-like sequences using next-character prediction.
@@ -78,3 +88,10 @@ To understand how small language models learn character patterns and generate ne
 ---
 
 Developed as part of Skill Nexis – Week 2 Internship Assignment.
+
+## 👩‍💻 Developer
+
+**Rithika S**  
+B.E. Computer Science and Engineering (AI & ML)
+
+Developed as part of Skill Nexis – Week 2 Internship.
